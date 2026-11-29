@@ -1,8 +1,11 @@
 @import "tailwindcss";
 
 @layer base {
+  html,
   body {
     font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
   }
 
   .font-de {
@@ -12,7 +15,16 @@
   }
 }
 
-/* Custom subtle scrollbar */
+/* Hide scrollbars cleanly on horizontal pill strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom subtle scrollbar for desktop */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;

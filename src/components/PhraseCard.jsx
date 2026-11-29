@@ -89,9 +89,9 @@ export function PhraseCard({
       {/* German Sentence (clickable to play!) */}
       <button
         onClick={() => onPlayNormal(phrase)}
-        className="w-full text-left focus:outline-none"
+        className="w-full text-left focus:outline-none active:opacity-80"
       >
-        <p className="font-de text-lg font-bold leading-snug tracking-tight text-white sm:text-xl">
+        <p className="font-de break-words text-base font-bold leading-snug tracking-tight text-white sm:text-xl">
           {phrase.de}
         </p>
       </button>
@@ -101,53 +101,53 @@ export function PhraseCard({
         {phrase.ar}
       </p>
 
-      {/* Audio & Pronunciation Controls */}
-      <div className="mt-3.5 flex flex-wrap items-center gap-2 border-t border-slate-800/80 pt-3">
+      {/* Audio & Pronunciation Controls — Mobile Touch-Friendly */}
+      <div className="mt-3.5 grid grid-cols-3 gap-2 border-t border-slate-800/80 pt-3 sm:flex sm:flex-wrap sm:items-center">
         <button
           onClick={() => onPlayNormal(phrase)}
-          className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold transition-all ${
+          className={`inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl px-2.5 py-2 text-xs font-bold transition-all sm:px-3.5 ${
             isPlaying
               ? 'animate-pulse-ring bg-blue-500 text-white'
               : 'bg-blue-600/90 text-white hover:bg-blue-500 active:scale-95'
           }`}
         >
-          <Volume2 className="h-4 w-4" />
-          <span>{isPlaying ? 'جاري النطق...' : 'استمع'}</span>
+          <Volume2 className="h-4 w-4 shrink-0" />
+          <span className="truncate">{isPlaying ? 'ينطق...' : 'استمع'}</span>
         </button>
 
         <button
           onClick={() => onPlaySlow(phrase)}
           title="نطق بطيء وواضح (0.75x)"
-          className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-800/90 px-3 py-2 text-xs font-semibold text-slate-200 transition-all hover:border-slate-600 hover:bg-slate-800 active:scale-95"
+          className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl border border-slate-700 bg-slate-800/90 px-2.5 py-2 text-xs font-semibold text-slate-200 transition-all hover:border-slate-600 hover:bg-slate-800 active:scale-95 sm:px-3"
         >
-          <Turtle className="h-4 w-4 text-emerald-400" />
+          <Turtle className="h-4 w-4 shrink-0 text-emerald-400" />
           <span>بطيء</span>
         </button>
 
         <button
           onClick={() => onToggleRecord(phrase.id)}
           title="سجّل صوتك وقارن نطقك بالألماني"
-          className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-semibold transition-all active:scale-95 ${
+          className={`inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl border px-2.5 py-2 text-xs font-semibold transition-all active:scale-95 sm:px-3 ${
             isRecording
-              ? 'border-rose-500 bg-rose-600 text-white animate-pulse'
+              ? 'animate-pulse border-rose-500 bg-rose-600 text-white'
               : 'border-slate-700 bg-slate-800/90 text-slate-200 hover:border-slate-600 hover:bg-slate-800'
           }`}
         >
-          {isRecording ? <Square className="h-3.5 w-3.5 fill-white" /> : <Mic className="h-3.5 w-3.5 text-rose-400" />}
-          <span>{isRecording ? 'إيقاف التسجيل' : 'سجّل صوتك'}</span>
+          {isRecording ? <Square className="h-3.5 w-3.5 shrink-0 fill-white" /> : <Mic className="h-3.5 w-3.5 shrink-0 text-rose-400" />}
+          <span className="truncate">{isRecording ? 'إيقاف' : 'سجّل'}</span>
         </button>
 
         {hasRecording && !isRecording && (
           <button
             onClick={() => onPlayRecording(phrase.id)}
-            className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-semibold transition-all ${
+            className={`col-span-3 inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-semibold transition-all sm:col-span-1 ${
               isPlayingRecording
                 ? 'border-emerald-400 bg-emerald-600 text-white'
                 : 'border-emerald-500/40 bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25'
             }`}
           >
             <Play className="h-3.5 w-3.5 fill-current" />
-            <span>اسمع نطقك</span>
+            <span>اسمع تسجيلك</span>
           </button>
         )}
       </div>
