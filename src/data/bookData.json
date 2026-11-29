@@ -1,0 +1,647 @@
+{
+  "bookTitle": "سوبر ألماني",
+  "subtitle": "أهم 5000 جملة في الألماني — الرفيق الصوتي والتفاعلي",
+  "readyPages": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "linguisticTags": [
+    {
+      "id": "رسمي",
+      "label": "رسمي",
+      "description": "يُستخدم في الشركات أو لما تتكلم بشكل جاد في مناسبة رسمية",
+      "color": "blue"
+    },
+    {
+      "id": "غير رسمي",
+      "label": "غير رسمي",
+      "description": "يُستخدم في التعاملات اليومية مع أصحابك وأهلك، مش في الحاجات الرسمية",
+      "color": "emerald"
+    },
+    {
+      "id": "عامي",
+      "label": "عامي",
+      "description": "تعبير شعبي مع الناس القريبين منك — تجنبه مع مديرك أو في المواقف الرسمية",
+      "color": "amber"
+    },
+    {
+      "id": "تعبير مجازي",
+      "label": "تعبير مجازي",
+      "description": "جملة معناها مجازي أو مثل شعبي (مش ترجمة حرفية)",
+      "color": "purple"
+    },
+    {
+      "id": "بذيء",
+      "label": "بذيء / قبيح",
+      "description": "تعبير قبيح — موجود في الكتاب عشان لو اتقالك تفهم معناه فقط، تجنب استخدامه",
+      "color": "rose"
+    }
+  ],
+  "toc": [
+    { "id": 1, "de": "Begrüßung und Verabschiedung", "ar": "التحية والوداع", "startPage": 10, "endPage": 11, "color": "#2563eb", "ready": true },
+    { "id": 2, "de": "Stellen Sie sich und andere Personen vor", "ar": "تقديم نفسك والأشخاص الآخرين", "startPage": 12, "endPage": 13, "color": "#1d4ed8", "ready": true },
+    { "id": 3, "de": "Wie geht es dir?", "ar": "كيف حالك", "startPage": 14, "endPage": 15, "color": "#65a30d", "ready": true },
+    { "id": 4, "de": "Beenden und Starten eines Gesprächs", "ar": "إنهاء وبدء محادثة", "startPage": 16, "endPage": 18, "color": "#7c3aed", "ready": true },
+    { "id": 5, "de": "Schlafenszeit und Schlafengehen", "ar": "وقت النوم", "startPage": 19, "endPage": 19, "color": "#b91c1c", "ready": true },
+    { "id": 6, "de": "Die Uhrzeit und das Datum sagen", "ar": "الوقت والتاريخ", "startPage": 20, "endPage": 22, "color": "#0284c7", "ready": false },
+    { "id": 7, "de": "Entschuldigung und Danke", "ar": "الشكر والشكر الجزيل", "startPage": 23, "endPage": 25, "color": "#0d9488", "ready": false },
+    { "id": 8, "de": "Über das Wetter sprechen", "ar": "الحديث عن الطقس", "startPage": 26, "endPage": 27, "color": "#0369a1", "ready": false },
+    { "id": 9, "de": "Über die Familie sprechen", "ar": "الحديث عن العائلة", "startPage": 28, "endPage": 29, "color": "#db2777", "ready": false },
+    { "id": 10, "de": "Kinder und Kindheit", "ar": "الأطفال والطفولة", "startPage": 30, "endPage": 35, "color": "#ea580c", "ready": false },
+    { "id": 11, "de": "Freunde und Beziehungen", "ar": "الأصدقاء والعلاقات", "startPage": 36, "endPage": 38, "color": "#e11d48", "ready": false },
+    { "id": 12, "de": "Wie man jemanden einlädt", "ar": "دعوة شخص ما", "startPage": 39, "endPage": 40, "color": "#9333ea", "ready": false },
+    { "id": 13, "de": "Umgang mit verschiedenen Arten von Menschen", "ar": "التعامل مع أنواع مختلفة من الناس", "startPage": 41, "endPage": 46, "color": "#4f46e5", "ready": false },
+    { "id": 14, "de": "Umgang mit Personen 2", "ar": "التعامل مع أنواع مختلفة من الناس 2", "startPage": 47, "endPage": 50, "color": "#4338ca", "ready": false },
+    { "id": 15, "de": "Wie man Menschen unterstützt und ermutigt", "ar": "كيفية دعم وتشجيع الناس", "startPage": 51, "endPage": 52, "color": "#16a34a", "ready": false },
+    { "id": 16, "de": "Wie man die Aufmerksamkeit gewinnt", "ar": "كيفية جذب انتباه الناس", "startPage": 53, "endPage": 53, "color": "#ca8a04", "ready": false },
+    { "id": 17, "de": "Über Geheimnisse sprechen", "ar": "الحديث عن الأسرار", "startPage": 54, "endPage": 54, "color": "#475569", "ready": false },
+    { "id": 18, "de": "Menschen beschreiben", "ar": "وصف الناس", "startPage": 55, "endPage": 55, "color": "#0891b2", "ready": false },
+    { "id": 19, "de": "Jemanden besuchen", "ar": "زيارة شخص ما", "startPage": 56, "endPage": 60, "color": "#2563eb", "ready": false },
+    { "id": 20, "de": "Was man zu besonderen Anlässen sagen sollte", "ar": "ما يُقال في المناسبات الخاصة", "startPage": 61, "endPage": 62, "color": "#d97706", "ready": false },
+    { "id": 21, "de": "Kommunikation mit Menschen aus anderen Ländern", "ar": "التواصل مع أشخاص من دول أخرى", "startPage": 63, "endPage": 63, "color": "#059669", "ready": false },
+    { "id": 22, "de": "Ihre Gefühle ausdrücken", "ar": "التعبير عن مشاعرك", "startPage": 64, "endPage": 66, "color": "#e11d48", "ready": false },
+    { "id": 23, "de": "Angst ausdrücken", "ar": "التعبير عن القلق", "startPage": 67, "endPage": 68, "color": "#991b1b", "ready": false },
+    { "id": 24, "de": "Auf die Gefühle der Menschen reagieren", "ar": "الرد على مشاعر الناس", "startPage": 69, "endPage": 69, "color": "#be123c", "ready": false },
+    { "id": 25, "de": "Im Supermarkt und Pizza-Restaurant", "ar": "السوبر ماركت ومطعم البيتزا", "startPage": 70, "endPage": 72, "color": "#d97706", "ready": false },
+    { "id": 26, "de": "Im Restaurant / Café", "ar": "في المطعم والمقهى", "startPage": 73, "endPage": 77, "color": "#b45309", "ready": false },
+    { "id": 27, "de": "In der Bäckerei", "ar": "المخبز", "startPage": 78, "endPage": 78, "color": "#a16207", "ready": false },
+    { "id": 28, "de": "Mahlzeiten und Kochen zu Hause", "ar": "وجبات الطعام والطبخ في المنزل", "startPage": 79, "endPage": 80, "color": "#c2410c", "ready": false },
+    { "id": 29, "de": "Gesundheit & Krankheit", "ar": "الصحة والمرض", "startPage": 81, "endPage": 84, "color": "#059669", "ready": false },
+    { "id": 30, "de": "Unfälle, Beim Arzt & In der Apotheke", "ar": "الحوادث وعند الطبيب وفي الصيدلية", "startPage": 85, "endPage": 93, "color": "#dc2626", "ready": false },
+    { "id": 31, "de": "Psychische Gesundheit", "ar": "الصحة النفسية", "startPage": 94, "endPage": 95, "color": "#7c3aed", "ready": false },
+    { "id": 32, "de": "Bekleidungsgeschäft, Einkaufen & Friseur", "ar": "التسوق والملابس والكوافير", "startPage": 96, "endPage": 103, "color": "#db2777", "ready": false },
+    { "id": 33, "de": "Meinungen, Zustimmen & Streitigkeiten", "ar": "الآراء والاتفاق والاختلاف والنزاعات", "startPage": 104, "endPage": 111, "color": "#2563eb", "ready": false },
+    { "id": 34, "de": "Reisen & Diskussion", "ar": "السفر والمناقشة", "startPage": 112, "endPage": 121, "color": "#0284c7", "ready": false },
+    { "id": 35, "de": "Telefonate & Transport", "ar": "المكالمات الهاتفية ووسائل المواصلات", "startPage": 122, "endPage": 128, "color": "#0891b2", "ready": false },
+    { "id": 36, "de": "Tankstelle, Automobile & Hotels", "ar": "محطة الوقود والسيارات والفنادق", "startPage": 129, "endPage": 134, "color": "#475569", "ready": false },
+    { "id": 37, "de": "Wohnungen, Hausprobleme & Haushalt", "ar": "السكن ومشاكل المنزل والأعمال المنزلية", "startPage": 135, "endPage": 142, "color": "#0d9488", "ready": false },
+    { "id": 38, "de": "Mit der Polizei sprechen", "ar": "الحديث مع الشرطة", "startPage": 143, "endPage": 145, "color": "#1e3a8a", "ready": false },
+    { "id": 39, "de": "Studieren und Prüfungen", "ar": "الدراسة والامتحانات", "startPage": 146, "endPage": 148, "color": "#15803d", "ready": false },
+    { "id": 40, "de": "Fernsehen, Computer, Sinne & Haustiere", "ar": "التلفزيون والكمبيوتر والحواس والحيوانات", "startPage": 149, "endPage": 154, "color": "#6d28d9", "ready": false },
+    { "id": 41, "de": "Tickets, Wegbeschreibungen & Ratschläge", "ar": "التذاكر والتوجيهات والمشورة", "startPage": 155, "endPage": 161, "color": "#0369a1", "ready": false },
+    { "id": 42, "de": "Vorhersagen & Warnungen", "ar": "التنبؤ والتحذيرات", "startPage": 162, "endPage": 163, "color": "#b45309", "ready": false },
+    { "id": 43, "de": "Geld und Banken", "ar": "المال والمصرف", "startPage": 164, "endPage": 167, "color": "#991b1b", "ready": false }
+  ],
+  "pages": [
+    {
+      "page": 10,
+      "chapterId": 1,
+      "chapterDe": "Begrüßung und Verabschiedung",
+      "chapterAr": "التحية والوداع",
+      "chapterIntro": "لما بتقابل شخص جديد أو شخص نعرفه، أول ما تشوفه لازم تحييه... تعال نشوف نقدر نقولها إزاي بالألماني.",
+      "color": "#2563eb",
+      "sections": [
+        {
+          "number": "01",
+          "de": "Allgemeine Grüße",
+          "ar": "التحية بشكل عام",
+          "phrases": [
+            { "id": "p10_01_01", "de": "Hallo", "ar": "أهلاً", "tag": null },
+            { "id": "p10_01_02", "de": "Tagchen", "ar": "أهلاً / نهارك سعيد (بشكل لطيف)", "tag": "غير رسمي" },
+            { "id": "p10_01_03", "de": "Wie geht es dir?", "ar": "إزيك؟", "tag": "غير رسمي" },
+            { "id": "p10_01_04", "de": "Wie geht es Ihnen?", "ar": "عامل إيه؟ (بصيغة احترام)", "tag": "رسمي" },
+            { "id": "p10_01_05", "de": "Wie läuft's denn so?", "ar": "إيه الأخبار؟", "tag": "غير رسمي" },
+            { "id": "p10_01_06", "de": "Wie ist es dir ergangen?", "ar": "عامل إيه؟ / أخبارك إيه؟", "tag": "غير رسمي" },
+            { "id": "p10_01_07", "de": "Wie ist es Ihnen ergangen?", "ar": "كيف كانت أحوال حضرتك؟", "tag": "رسمي" },
+            { "id": "p10_01_08", "de": "Was ist los?", "ar": "إيه الأخبار؟ / في إيه؟", "tag": "غير رسمي" },
+            { "id": "p10_01_09", "de": "Was gibt's Neues?", "ar": "إيه الجديد؟", "tag": "غير رسمي" },
+            { "id": "p10_01_10", "de": "Hallo, wie ist das Leben?", "ar": "أهلاً، الدنيا عاملة إيه معاك؟", "tag": "غير رسمي" }
+          ]
+        },
+        {
+          "number": "02",
+          "de": "Grüße zu verschiedenen Zeiten",
+          "ar": "لما بتسلم على حد في أوقات مختلفة",
+          "phrases": [
+            { "id": "p10_02_01", "de": "Guten Morgen!", "ar": "صباح الخير", "tag": null },
+            { "id": "p10_02_02", "de": "Morgen!", "ar": "صباح الخير (مختصرة)", "tag": "غير رسمي" },
+            { "id": "p10_02_03", "de": "Guten Tag!", "ar": "نهارك سعيد", "tag": null },
+            { "id": "p10_02_04", "de": "Guten Nachmittag!", "ar": "مساء الخير (بعد العصر)", "tag": null },
+            { "id": "p10_02_05", "de": "Guten Abend!", "ar": "مساء الخير", "tag": null }
+          ],
+          "tip": "خلي بالك: Guten Nachmittag بتتقال من بعد العصر لحد المغرب."
+        },
+        {
+          "number": "03",
+          "de": "Begrüßung einer Person, die du lange nicht gesehen hast",
+          "ar": "لما تسلم على حد مشوفتوش من فترة طويلة",
+          "phrases": [
+            { "id": "p10_03_01", "de": "Wo warst du?", "ar": "كنت مختفي فين؟", "tag": "غير رسمي" },
+            { "id": "p10_03_02", "de": "Wo waren Sie?", "ar": "مختفي فين؟ (رسمي)", "tag": "رسمي" },
+            { "id": "p10_03_03", "de": "Wo bist du gewesen?", "ar": "أين كنت؟", "tag": "غير رسمي" }
+          ]
+        },
+        {
+          "number": "04",
+          "de": "Überraschung beim Treffen mit jemandem ausdrücken",
+          "ar": "لما بتتفاجئ بمقابلة حد",
+          "phrases": [
+            { "id": "p10_04_01", "de": "Was für eine Überraschung, Sie hier zu sehen!", "ar": "إيه المفاجأة دي إني شفتك هنا!", "tag": "رسمي" },
+            { "id": "p10_04_02", "de": "Nanu, dass du hier bist!", "ar": "حلو إني قابلتك هنا!", "tag": "غير رسمي" },
+            { "id": "p10_04_03", "de": "Ich hätte nie gedacht, dass ich dich hier sehen würde.", "ar": "متخيلتش إني ممكن أشوفك هنا.", "tag": "غير رسمي" },
+            { "id": "p10_04_04", "de": "Was machst du in diesem Teil der Stadt?", "ar": "بتعمل إيه في الجزء ده من المدينة؟", "tag": "غير رسمي" },
+            { "id": "p10_04_05", "de": "Was hast du so in letzter Zeit gemacht?", "ar": "كنت بتعمل إيه الفترة اللي فاتت؟", "tag": "غير رسمي" }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "chapterId": 1,
+      "chapterDe": "Begrüßung und Verabschiedung",
+      "chapterAr": "التحية والوداع",
+      "color": "#2563eb",
+      "sections": [
+        {
+          "number": "05",
+          "de": "Auf Wiedersehen / Einfache Verabschiedung",
+          "ar": "طرق بسيطة عشان تقول مع السلامة",
+          "phrases": [
+            { "id": "p11_05_01", "de": "Auf Wiedersehen.", "ar": "مع السلامة", "tag": "رسمي" },
+            { "id": "p11_05_02", "de": "Einen schönen Tag noch!", "ar": "أتمنى لك يوم سعيد", "tag": null },
+            { "id": "p11_05_03", "de": "Gute Nacht!", "ar": "تصبح على خير", "tag": null },
+            { "id": "p11_05_04", "de": "Bis später.", "ar": "مع السلامة لحد ما أشوفك تاني", "tag": null },
+            { "id": "p11_05_05", "de": "Auf Wiedersehen und bis zum nächsten Mal.", "ar": "مع السلامة وإلى اللقاء المرة الجاية", "tag": "رسمي" },
+            { "id": "p11_05_06", "de": "Bis bald.", "ar": "سلام دلوقتي / أشوفك قريب", "tag": null },
+            { "id": "p11_05_07", "de": "Bis später, tschüss!", "ar": "أشوفك بعدين، سلام", "tag": "غير رسمي" },
+            { "id": "p11_05_08", "de": "Wir sprechen uns später.", "ar": "هنتكلم بعدين", "tag": null },
+            { "id": "p11_05_09", "de": "Ich werde bald mit dir reden.", "ar": "هكلمك قريب", "tag": "غير رسمي" },
+            { "id": "p11_05_10", "de": "Lassen Sie uns bald wieder treffen.", "ar": "خلينا نتقابل قريب", "tag": "رسمي" },
+            { "id": "p11_05_11", "de": "Ich seh dich dann gleich.", "ar": "هشوفك في القريب العاجل", "tag": "غير رسمي" },
+            { "id": "p11_05_12", "de": "Wir sehen uns! Bis zum nächsten Mal!", "ar": "أشوفك المرة الجاية!", "tag": "غير رسمي" },
+            { "id": "p11_05_13", "de": "Wir sehen uns morgen.", "ar": "أشوفك بكرة", "tag": null },
+            { "id": "p11_05_14", "de": "Schön, dich zu treffen.", "ar": "مبسوط إني شوفتك", "tag": "غير رسمي" },
+            { "id": "p11_05_15", "de": "Es war schön, mit dir zu sprechen.", "ar": "مبسوط إني اتكلمت معاك", "tag": "غير رسمي" },
+            { "id": "p11_05_16", "de": "Mach's gut!", "ar": "خلي بالك من نفسك", "tag": "غير رسمي" },
+            { "id": "p11_05_17", "de": "Es war schön, dich zu sehen.", "ar": "مبسوط إني شوفتك", "tag": "غير رسمي" },
+            { "id": "p11_05_18", "de": "Es freut uns, Sie hier zu treffen.", "ar": "سعدنا بمقابلتك هنا", "tag": "رسمي" },
+            { "id": "p11_05_19", "de": "Es war ein Vergnügen, Sie kennenzulernen.", "ar": "من دواعي سروري إني قابلتك", "tag": "رسمي" },
+            { "id": "p11_05_20", "de": "Es ist mir ein Vergnügen gewesen.", "ar": "حقيقي مبسوط إني شوفتك", "tag": "رسمي" }
+          ]
+        },
+        {
+          "number": "06",
+          "de": "Einen Ort verlassen",
+          "ar": "لما بتمشي من المكان",
+          "phrases": [
+            { "id": "p11_06_01", "de": "Bereit zu gehen?", "ar": "هل إحنا جاهزين عشان نمشي؟", "tag": null },
+            { "id": "p11_06_02", "de": "Seid ihr fertig?", "ar": "هل خلصتوا اللي بتعملوه؟", "tag": "غير رسمي" },
+            { "id": "p11_06_03", "de": "Bist du fertig?", "ar": "جاهز تمشي؟", "tag": "غير رسمي" },
+            { "id": "p11_06_04", "de": "Sind Sie bereit?", "ar": "جاهز حضرتك؟", "tag": "رسمي" },
+            { "id": "p11_06_05", "de": "Machen wir uns auf den Weg.", "ar": "يلا نمشي / خلينا نتحرك", "tag": null },
+            { "id": "p11_06_06", "de": "Lass uns losgehen!", "ar": "يلا بينا نمشي!", "tag": "غير رسمي" }
+          ]
+        },
+        {
+          "number": "07",
+          "de": "Wie man mit jemandem in Kontakt bleibt",
+          "ar": "لما بتحب تتكلم مع حد وتفضلوا على تواصل",
+          "phrases": [
+            { "id": "p11_07_01", "de": "Wir sehen uns, wenn ich nach Hause komme.", "ar": "هكلمك / أشوفك لما أوصل البيت", "tag": null },
+            { "id": "p11_07_02", "de": "Ruf uns an, wenn du dort bist.", "ar": "كلمني لما تروح هناك", "tag": "غير رسمي" },
+            { "id": "p11_07_03", "de": "Vergiss nicht anzurufen!", "ar": "متنساش تكلمني", "tag": "غير رسمي" },
+            { "id": "p11_07_04", "de": "Schreib mir!", "ar": "راسلني / ابعتلي", "tag": "غير رسمي" },
+            { "id": "p11_07_05", "de": "Du hörst von mir.", "ar": "هبلغك / هكلمك قريب", "tag": null },
+            { "id": "p11_07_06", "de": "Lassen Sie uns in Verbindung bleiben.", "ar": "خلينا على تواصل", "tag": "رسمي" }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "chapterId": 2,
+      "chapterDe": "Stellen Sie sich und andere Personen vor",
+      "chapterAr": "تقديم نفسك والأشخاص الآخرين",
+      "chapterIntro": "مش عارف تقول إيه لما تقابل حد لأول مرة؟ مش عارف تقدم نفسك أو تتعرف على اللي قدامك؟ تعال نشوف سوا.",
+      "color": "#1d4ed8",
+      "sections": [
+        {
+          "number": "01",
+          "de": "Wie stellt man sich vor?",
+          "ar": "لو عايز تعرّف نفسك",
+          "phrases": [
+            { "id": "p12_01_01", "de": "Hallo, ich bin Ahmed. Es freut mich, Sie kennenzulernen.", "ar": "أهلاً، أنا أحمد، مبسوط إني قابلتك", "tag": "رسمي" },
+            { "id": "p12_01_02", "de": "Hallo, mein Name ist Ahmed. Ich freue mich, Sie kennenzulernen.", "ar": "أهلاً، اسمي أحمد، أتشرف إني قابلتك", "tag": "رسمي" },
+            { "id": "p12_01_03", "de": "Ich glaube, wir kennen uns noch nicht. Mein Name ist Ahmed. Es freut mich, dich kennenzulernen.", "ar": "معتقدش إننا اتقابلنا قبل كده، اسمي أحمد، مبسوط إني قابلتك", "tag": "غير رسمي" },
+            { "id": "p12_01_04", "de": "Darf ich mich vorstellen? Ich bin Ahmed.", "ar": "اسمحلي أعرفك بنفسي، أنا أحمد", "tag": "رسمي" },
+            { "id": "p12_01_05", "de": "Hallo, ich bin Ahmed. Wie geht es Ihnen?", "ar": "أهلاً، أنا أحمد، عامل إيه؟", "tag": "رسمي" }
+          ]
+        },
+        {
+          "number": "02",
+          "de": "Jemandem jemand anderen vorstellen",
+          "ar": "لو عايز تعرّف شخص على شخص تاني",
+          "phrases": [
+            { "id": "p12_02_01", "de": "Ich möchte dir Ahmed vorstellen.", "ar": "عايز أعرفك على أحمد", "tag": "غير رسمي" },
+            { "id": "p12_02_02", "de": "Das ist mein Freund.", "ar": "ده صاحبي", "tag": "غير رسمي" },
+            { "id": "p12_02_03", "de": "Mohammed, das ist Ali. Ali, Mohammed.", "ar": "محمد، ده علي. علي، محمد.", "tag": null },
+            { "id": "p12_02_04", "de": "Sara, hast du Amr kennengelernt?", "ar": "سارة، قابلتي عمرو؟", "tag": "غير رسمي" },
+            { "id": "p12_02_05", "de": "Amr, kennst du Sara?", "ar": "عمرو، تعرف سارة؟", "tag": "غير رسمي" },
+            { "id": "p12_02_06", "de": "Ihr beide kennt euch?", "ar": "انتوا الاتنين تعرفوا بعض؟", "tag": "غير رسمي" },
+            { "id": "p12_02_07", "de": "Kennen wir uns?", "ar": "اتقابلنا قبل كده؟", "tag": null },
+            { "id": "p12_02_08", "de": "Wurden Sie beide vorgestellt?", "ar": "انتوا الاتنين اتعرفتوا على بعض؟", "tag": "رسمي" },
+            { "id": "p12_02_09", "de": "Oh, tut mir leid, wie albern von mir. Tom, das ist Mary.", "ar": "أوه، أنا آسف إيه الغباء مني ده! توم، دي ماري.", "tag": "غير رسمي" },
+            { "id": "p12_02_10", "de": "Sara, Amr ist der Typ, von dem ich dir erzählt habe.", "ar": "سارة، عمرو هو الولد اللي حكيتلك عنه", "tag": "غير رسمي" },
+            { "id": "p12_02_11", "de": "Habt ihr viel gemeinsam?", "ar": "انتوا الاتنين بينكم حاجات مشتركة كتير؟", "tag": "غير رسمي" }
+          ]
+        },
+        {
+          "number": "03",
+          "de": "Wenn Sie gerade jemandem vorgestellt wurden",
+          "ar": "لو شخص عرفك على شخص تاني... هتقوله",
+          "phrases": [
+            { "id": "p12_03_01", "de": "Schön, dich kennenzulernen.", "ar": "مبسوط إني اتعرفت عليك", "tag": "غير رسمي" },
+            { "id": "p12_03_02", "de": "Es freut uns, Sie hier zu treffen.", "ar": "اتشرفت / مبسوط إني شوفتك", "tag": "رسمي" },
+            { "id": "p12_03_03", "de": "Es freut mich, Sie kennenzulernen.", "ar": "من اللطيف إني قابلتك", "tag": "رسمي" },
+            { "id": "p12_03_04", "de": "Es ist mir ein Vergnügen.", "ar": "اتشرفت إني قابلتك", "tag": "رسمي" },
+            { "id": "p12_03_05", "de": "Es ist mir eine Freude, Sie endlich kennenzulernen.", "ar": "اتشرفت / اتبسطت إني أخيراً قابلتك", "tag": "رسمي" }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "chapterId": 2,
+      "chapterDe": "Stellen Sie sich und andere Personen vor",
+      "chapterAr": "تقديم نفسك والأشخاص الآخرين",
+      "color": "#1d4ed8",
+      "sections": [
+        {
+          "number": "03b",
+          "de": "Weitere höfliche Antworten",
+          "ar": "تكملة الردود اللطيفة عند التعارف",
+          "phrases": [
+            { "id": "p13_03_01", "de": "Es freut mich, Ihre Bekanntschaft zu machen.", "ar": "يسعدني إني أتعرف عليك", "tag": "رسمي" },
+            { "id": "p13_03_02", "de": "Ist mir ein Vergnügen.", "ar": "ليا الشرف", "tag": "رسمي" },
+            { "id": "p13_03_03", "de": "Ich wollte dich schon seit einiger Zeit kennenlernen.", "ar": "كنت مستني أقابلك بقالي حبة", "tag": "غير رسمي" },
+            { "id": "p13_03_04", "de": "Ahmed hat mir alles über dich erzählt.", "ar": "أحمد حكالي كل حاجة عنك", "tag": "غير رسمي" },
+            { "id": "p13_03_05", "de": "Ich habe schon viel von dir gehört.", "ar": "سمعت عنك كتير", "tag": "غير رسمي" },
+            { "id": "p13_03_06", "de": "Ich habe so viel von dir gehört, dass ich das Gefühl habe, dich schon zu kennen.", "ar": "سمعت عنك كتير لدرجة إني حاسس إني أعرفك من قبل كده", "tag": "غير رسمي" }
+          ]
+        },
+        {
+          "number": "04",
+          "de": "So treffen wir uns endlich von Angesicht zu Angesicht",
+          "ar": "أخيراً اتقابلنا وجه لوجه",
+          "phrases": [
+            { "id": "p13_04_01", "de": "Es tut mir leid, wie war noch mal dein Name? Ich habe es nicht mitbekommen.", "ar": "أنا آسف، اسمك إيه تاني؟ مسمعتوش", "tag": "غير رسمي" },
+            { "id": "p13_04_02", "de": "Ich bin schrecklich mit Namen.", "ar": "أنا فظيع في الأسماء (بنساها)", "tag": "غير رسمي" },
+            { "id": "p13_04_03", "de": "Es ist schön, Sie persönlich kennenzulernen.", "ar": "اتبسطت أوي إني قابلتك في الحقيقة", "tag": "رسمي" }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "chapterId": 3,
+      "chapterDe": "Wie geht es dir?",
+      "chapterAr": "كيف حالك",
+      "chapterIntro": "ده غالباً الحديث اللي بيدور بينا وبين أي حد بنقابله يومياً... تعال نشوف الكلام ده بيتقال ويتنطق إزاي بالألماني.",
+      "color": "#65a30d",
+      "sections": [
+        {
+          "number": "01",
+          "de": "Fragen, wie es jemandem geht",
+          "ar": "إزاي تسأل شخص عن أحواله",
+          "phrases": [
+            { "id": "p14_01_01", "de": "Wie geht es Ihnen?", "ar": "عامل إيه حضرتك؟", "tag": "رسمي" },
+            { "id": "p14_01_02", "de": "Wie ist es Ihnen ergangen?", "ar": "أخبارك كانت إيه؟", "tag": "رسمي" },
+            { "id": "p14_01_03", "de": "Wie geht's dir?", "ar": "إزيك؟ (مختصرة في الكلام)", "tag": "غير رسمي" },
+            { "id": "p14_01_04", "de": "Wie geht es dir heute?", "ar": "عامل إيه النهاردة؟", "tag": "غير رسمي" },
+            { "id": "p14_01_05", "de": "Alles gut?", "ar": "كله كويس؟", "tag": "غير رسمي" },
+            { "id": "p14_01_06", "de": "Wie geht's der Familie?", "ar": "عيلتك عاملة إيه؟", "tag": null },
+            { "id": "p14_01_07", "de": "Wie fühlen Sie sich?", "ar": "حاسس بإيه؟ / عامل إيه؟", "tag": "رسمي" },
+            { "id": "p14_01_08", "de": "Geht es Ihnen heute besser?", "ar": "حاسس إنك أحسن النهاردة؟", "tag": "رسمي" }
+          ]
+        },
+        {
+          "number": "02",
+          "de": "Jemanden fragen, wie es läuft",
+          "ar": "لما تسأل حد عن أموره ماشية إزاي",
+          "phrases": [
+            { "id": "p14_02_01", "de": "Also, wie geht es dir?", "ar": "طب، إيه الأخبار؟", "tag": "غير رسمي" },
+            { "id": "p14_02_02", "de": "Wie geht's, wie steht's bei dir?", "ar": "إيه الأخبار والدنيا عاملة إيه؟", "tag": "عامي" },
+            { "id": "p14_02_03", "de": "Wie geht es dir so?", "ar": "الدنيا عاملة إيه معاك؟", "tag": "غير رسمي" },
+            { "id": "p14_02_04", "de": "Wie läuft's bei der Arbeit?", "ar": "الشغل أخباره إيه؟", "tag": "غير رسمي" },
+            { "id": "p14_02_05", "de": "Wie läuft's?", "ar": "الدنيا ماشية إزاي؟", "tag": "عامي" },
+            { "id": "p14_02_06", "de": "Wie geht's mit den kleinen Dingen?", "ar": "إيه أخبار التفاصيل اليومية؟", "tag": "غير رسمي" },
+            { "id": "p14_02_07", "de": "Wie läuft's mit allem?", "ar": "كل حاجة ماشية إزاي؟", "tag": "غير رسمي" },
+            { "id": "p14_02_08", "de": "Wie laufen die Dinge?", "ar": "كيف تجري الأمور؟", "tag": null }
+          ]
+        },
+        {
+          "number": "03",
+          "de": "Was soll ich sagen, wenn es dir gut geht?",
+          "ar": "لو إنت بخير هترد وتقول",
+          "phrases": [
+            { "id": "p14_03_01", "de": "Mir geht es gut.", "ar": "أنا بخير", "tag": null },
+            { "id": "p14_03_02", "de": "Großartig!", "ar": "عظيم / بخير جداً", "tag": null },
+            { "id": "p14_03_03", "de": "Alles in Ordnung.", "ar": "كله تمام / بخير", "tag": null }
+          ],
+          "tip": "خلي بالك: ممكن تستخدم قبلهم (Ich bin ...) لما توصف حالتك."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "chapterId": 3,
+      "chapterDe": "Wie geht es dir?",
+      "chapterAr": "كيف حالك",
+      "color": "#65a30d",
+      "sections": [
+        {
+          "number": "03b",
+          "de": "Positive Antworten",
+          "ar": "ردود إيجابية لما تكون بخير",
+          "phrases": [
+            { "id": "p15_03_01", "de": "Ich kann mich nicht beschweren.", "ar": "مقدرش أشتكي (الحمد لله تمام)", "tag": null },
+            { "id": "p15_03_02", "de": "Ich bleibe beschäftigt.", "ar": "مشغول بشغل نفسي", "tag": null },
+            { "id": "p15_03_03", "de": "Ich halte mich aus Ärger heraus.", "ar": "بخلي نفسي بعيد عن المشاكل", "tag": "غير رسمي" },
+            { "id": "p15_03_04", "de": "Alles bestens! Mir geht's gut.", "ar": "كله تمام وبأفضل حال", "tag": "غير رسمي" },
+            { "id": "p15_03_05", "de": "Könnte nicht besser sein.", "ar": "مفيش أحسن من كده / بأفضل حال", "tag": null },
+            { "id": "p15_03_06", "de": "Ich bin überglücklich.", "ar": "أنا سعيد جداً", "tag": null }
+          ]
+        },
+        {
+          "number": "03c",
+          "de": "Wenn es dir mittelmäßig oder nicht so gut geht",
+          "ar": "ولو إنت لا كويس ولا وحش... أو مش بخير هترد وتقول",
+          "phrases": [
+            { "id": "p15_03_07", "de": "Ich komme so durch.", "ar": "بنتعايش / ماشية", "tag": "غير رسمي" },
+            { "id": "p15_03_08", "de": "So mittelmäßig.", "ar": "عادي / نص نص", "tag": null },
+            { "id": "p15_03_09", "de": "Teils, teils.", "ar": "نص نص", "tag": "غير رسمي" },
+            { "id": "p15_03_10", "de": "So wie immer.", "ar": "زي العادة", "tag": null },
+            { "id": "p15_03_11", "de": "Das Gleiche wie immer.", "ar": "نفس المعتاد", "tag": null },
+            { "id": "p15_03_12", "de": "Ich wurstle mich so durch.", "ar": "بدبر أموري وبحاول أتأقلم", "tag": "عامي" },
+            { "id": "p15_03_13", "de": "Es könnte schlimmer sein.", "ar": "كان ممكن يكون أسوأ", "tag": null },
+            { "id": "p15_03_14", "de": "Nicht gut.", "ar": "مش بخير", "tag": null },
+            { "id": "p15_03_15", "de": "Nicht so gut.", "ar": "مش قد كده / مش كويس أوي", "tag": null },
+            { "id": "p15_03_16", "de": "Nicht besonders gut.", "ar": "مش كويس أوي", "tag": null },
+            { "id": "p15_03_17", "de": "Nicht so toll.", "ar": "مش في أحسن حال", "tag": "غير رسمي" },
+            { "id": "p15_03_18", "de": "Irgendwie mies.", "ar": "سيئ / وحش شوية", "tag": "عامي" },
+            { "id": "p15_03_19", "de": "Lausig!", "ar": "سيئ جداً", "tag": "عامي" },
+            { "id": "p15_03_20", "de": "Ich habe schon bessere Tage erlebt.", "ar": "عدى عليا أيام أحسن من كده", "tag": null },
+            { "id": "p15_03_21", "de": "Es ging mir schon mal besser.", "ar": "كنت أحسن من كده", "tag": null },
+            { "id": "p15_03_22", "de": "Ich habe mich nicht gut gefühlt.", "ar": "كنت عيان / مش حاسس إني بخير", "tag": null }
+          ]
+        },
+        {
+          "number": "04",
+          "de": "Erklären, dass Sie beschäftigt waren",
+          "ar": "توضح إنك كنت مشغول",
+          "phrases": [
+            { "id": "p15_04_01", "de": "Ich bin beschäftigt.", "ar": "أنا مشغول", "tag": null },
+            { "id": "p15_04_02", "de": "Ich habe mich beschäftigt gehalten.", "ar": "كنت بشغل نفسي", "tag": null },
+            { "id": "p15_04_03", "de": "Ich bin total überlastet.", "ar": "غرقان في الشغل / مشغول جداً", "tag": null },
+            { "id": "p15_04_04", "de": "Dafür habe ich einfach keine Zeit.", "ar": "معنديش وقت أتنفس / معنديش وقت أفكر", "tag": null },
+            { "id": "p15_04_05", "de": "Der Tag hat nicht genug Stunden.", "ar": "مفيش وقت كفاية في اليوم", "tag": "تعبير مجازي" }
+          ],
+          "tip": "خلي بالك: الجمل دي كلها بتعبر عن إنك مشغول جداً ومضغوط في الوقت."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "chapterId": 4,
+      "chapterDe": "Beenden und Starten eines Gesprächs",
+      "chapterAr": "إنهاء وبدء محادثة",
+      "chapterIntro": "لو عايز تبدأ كلام مع حد بالألماني... أو تدخل في الموضوع بسرعة.",
+      "color": "#7c3aed",
+      "sections": [
+        {
+          "number": "01",
+          "de": "Beginn eines informellen Gesprächs",
+          "ar": "تبدأ محادثة غير رسمية",
+          "phrases": [
+            { "id": "p16_01_01", "de": "Rate mal?", "ar": "خمن كده إيه اللي حصل!", "tag": "غير رسمي" },
+            { "id": "p16_01_02", "de": "Hast du das Neueste gehört?", "ar": "سمعت آخر الأخبار؟", "tag": "غير رسمي" },
+            { "id": "p16_01_03", "de": "Hast du schon gehört?", "ar": "سمعت اللي حصل؟", "tag": "غير رسمي" },
+            { "id": "p16_01_04", "de": "Hast du gesehen, was hier passiert ist?", "ar": "شوفت إيه اللي حصل هنا؟", "tag": "غير رسمي" },
+            { "id": "p16_01_05", "de": "Haben Sie die Nachricht gehört?", "ar": "سمعت الأخبار؟", "tag": "رسمي" },
+            { "id": "p16_01_06", "de": "Du wirst nie erraten, was ich gehört habe.", "ar": "عمرك ما هتخمن أنا سمعت إيه!", "tag": "غير رسمي" },
+            { "id": "p16_01_07", "de": "Rate mal, was ich gerade herausgefunden habe!", "ar": "خمن اكتشفت إيه دلوقتي!", "tag": "غير رسمي" },
+            { "id": "p16_01_08", "de": "Das wirst du nicht glauben!", "ar": "مش هتصدقني!", "tag": "غير رسمي" },
+            { "id": "p16_01_09", "de": "Du wirst nicht glauben, was Samy mir gerade erzählt hat.", "ar": "مش هتصدق اللي سامي قاله دلوقتي", "tag": "غير رسمي" },
+            { "id": "p16_01_10", "de": "Hör dir das mal an!", "ar": "بقولك اسمع ده!", "tag": "عامي" }
+          ],
+          "tip": "خلي بالك: بنستخدم الجمل دي عشان نلفت انتباه الشخص لكلامنا ونشده لينا."
+        },
+        {
+          "number": "02",
+          "de": "Jemanden zum Gespräch einladen",
+          "ar": "بتدعو حد للكلام",
+          "phrases": [
+            { "id": "p16_02_01", "de": "Hast du kurz Zeit?", "ar": "فاضي دقيقة؟", "tag": "غير رسمي" },
+            { "id": "p16_02_02", "de": "Ich muss mit dir reden.", "ar": "محتاج أتكلم معاك", "tag": "غير رسمي" },
+            { "id": "p16_02_03", "de": "Können wir reden?", "ar": "ممكن نتكلم؟", "tag": null },
+            { "id": "p16_02_04", "de": "Kann ich mit Ihnen sprechen?", "ar": "ممكن أتكلم معاك حضرتك؟", "tag": "رسمي" },
+            { "id": "p16_02_05", "de": "Darf ich kurz stören?", "ar": "ممكن كلمة صغيرة؟ / أستأذنك ثانية", "tag": "رسمي" },
+            { "id": "p16_02_06", "de": "Lass uns reden.", "ar": "يلا نتكلم", "tag": "غير رسمي" },
+            { "id": "p16_02_07", "de": "Lass uns plaudern.", "ar": "يلا ندردش", "tag": "عامي" }
+          ]
+        },
+        {
+          "number": "03",
+          "de": "Bitten Sie den Redner, auf den Punkt zu kommen",
+          "ar": "لما تقول لحد يدخل في الموضوع",
+          "phrases": [
+            { "id": "p16_03_01", "de": "Was willst du damit sagen?", "ar": "قصدك إيه بالكلام ده؟", "tag": "غير رسمي" },
+            { "id": "p16_03_02", "de": "Aber was soll das bringen?", "ar": "إيه الفكرة من ورا ده؟", "tag": null },
+            { "id": "p16_03_03", "de": "Was ist das Ergebnis?", "ar": "إيه النتيجة اللي تقصدها؟", "tag": null },
+            { "id": "p16_03_04", "de": "Was ist das Endergebnis?", "ar": "إيه الخلاصة؟", "tag": null },
+            { "id": "p16_03_05", "de": "Was zum Teufel versuchst du mir mitzuteilen?", "ar": "إنت بتحاول تقول إيه بالظبط؟ (بغضب)", "tag": "عامي" },
+            { "id": "p16_03_06", "de": "Komm auf den Punkt.", "ar": "خليك دوغري / ادخل في النقطة المهمة", "tag": null },
+            { "id": "p16_03_07", "de": "Kommen Sie zum Kern der Sache.", "ar": "ادخل في صلب الموضوع", "tag": "رسمي" },
+            { "id": "p16_03_08", "de": "Komm zur Sache!", "ar": "ادخل في الموضوع!", "tag": "غير رسمي" }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "chapterId": 4,
+      "chapterDe": "Beenden und Starten eines Gesprächs",
+      "chapterAr": "إنهاء وبدء محادثة",
+      "color": "#7c3aed",
+      "sections": [
+        {
+          "number": "04",
+          "de": "Verschiedene Konversationsphrasen",
+          "ar": "عبارات محادثة متفرقة",
+          "phrases": [
+            { "id": "p17_04_01", "de": "Wenn ich mal dürfte...", "ar": "لو سمحتلي...", "tag": "رسمي" },
+            { "id": "p17_04_02", "de": "Wenn ich unterbrechen darf...", "ar": "لو سمحتلي أقطع كلامك...", "tag": "رسمي" },
+            { "id": "p17_04_03", "de": "Wenn ich ein paar Informationen hinzufügen darf...", "ar": "لو سمحتلي أزود شوية معلومات...", "tag": "رسمي" },
+            { "id": "p17_04_04", "de": "Verzeihen Sie meinen Ausdruck.", "ar": "اعذرني على ألفاظي", "tag": "رسمي" },
+            { "id": "p17_04_05", "de": "Kein Wortspiel beabsichtigt.", "ar": "مفيش داعي للهزار / بدون تورية", "tag": null },
+            { "id": "p17_04_06", "de": "Weißt du, was ich meine?", "ar": "فاهم أنا أقصد إيه؟", "tag": "غير رسمي" },
+            { "id": "p17_04_07", "de": "Wissen Sie, was ich meine?", "ar": "فاهم حضرتك أنا أقصد إيه؟", "tag": "رسمي" }
+          ],
+          "tip": "خلي بالك: لما حد يوجهلك كلام مش لطيف أو كلمة خارجة فبيعتذر بلباقة."
+        },
+        {
+          "number": "05",
+          "de": "Jemanden ermutigen, klar zu sprechen",
+          "ar": "لو عايز تشجّع حد يتكلم بصراحة",
+          "phrases": [
+            { "id": "p17_05_01", "de": "Raus damit!", "ar": "قول اللي عندك!", "tag": "غير رسمي" },
+            { "id": "p17_05_02", "de": "Erspare mir nichts.", "ar": "متخبيش حاجة عليا", "tag": null },
+            { "id": "p17_05_03", "de": "Sag es mir offen und ehrlich.", "ar": "خليك صريح وقول بصراحة", "tag": null },
+            { "id": "p17_05_04", "de": "Sag es mir einfach klar und deutlich.", "ar": "قول بصراحة ومن غير لف", "tag": null },
+            { "id": "p17_05_05", "de": "Reden Sie nicht um den heißen Brei herum.", "ar": "متلفش وتدور", "tag": "تعبير مجازي" },
+            { "id": "p17_05_06", "de": "Hör auf, um den heißen Brei herumzureden!", "ar": "بطّل لف ودوران!", "tag": "تعبير مجازي" },
+            { "id": "p17_05_07", "de": "Leg deine Karten auf den Tisch.", "ar": "اكشف أوراقك (اتكلم على المكشوف)", "tag": "تعبير مجازي" },
+            { "id": "p17_05_08", "de": "Hören Sie auf, im Kreis zu sprechen.", "ar": "بطل لف ودوران في الكلام", "tag": "رسمي" },
+            { "id": "p17_05_09", "de": "Hör auf mit dem Scheiß!", "ar": "كف عن الهراء / بطّل كلام فاضي!", "tag": "بذيء" }
+          ],
+          "tip": "خلي بالك: Leg deine Karten auf den Tisch معناها اتكلم بصراحة وعلى المكشوف."
+        },
+        {
+          "number": "06",
+          "de": "Ich wiederhole, was du gesagt hast",
+          "ar": "لما تيجي تعيد حاجة إنت قولتها قبل كده",
+          "phrases": [
+            { "id": "p17_06_01", "de": "Ich wiederhole mich.", "ar": "أنا بعيد كلامي", "tag": null },
+            { "id": "p17_06_02", "de": "Erlauben Sie mir, mich zu wiederholen.", "ar": "اسمحلي أعيد اللي قولته", "tag": "رسمي" },
+            { "id": "p17_06_03", "de": "Wie ich schon sagte...", "ar": "زي ما قولتلك قبل كده...", "tag": null },
+            { "id": "p17_06_04", "de": "Wie oft muss ich dir das noch sagen?", "ar": "لازم أقولك كام مرة؟", "tag": "غير رسمي" },
+            { "id": "p17_06_05", "de": "Ich habe es dir schon tausendmal gesagt.", "ar": "قولتلك مرة وألف مرة!", "tag": "غير رسمي" }
+          ]
+        },
+        {
+          "number": "07",
+          "de": "Wenn sich jemand wiederholt",
+          "ar": "طب لو حد هو اللي بيكرر كلامه",
+          "phrases": [
+            { "id": "p17_07_01", "de": "Du hast das schon gesagt.", "ar": "إنت قولت ده قبل كده", "tag": "غير رسمي" },
+            { "id": "p17_07_02", "de": "Hör auf, immer dasselbe zu wiederholen.", "ar": "بطّل تتكلم في نفس الموضوع", "tag": "غير رسمي" },
+            { "id": "p17_07_03", "de": "Es klingt, als hättest du einen Sprung in der Platte.", "ar": "عامل زي الأسطوانة المشروخة (بتعيد وتزيد)", "tag": "تعبير مجازي" },
+            { "id": "p17_07_04", "de": "Wir haben Sie verstanden.", "ar": "خلاص فهمنا قصدك / سمعناك بالفعل", "tag": "رسمي" }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "chapterId": 4,
+      "chapterDe": "Beenden und Starten eines Gesprächs",
+      "chapterAr": "إنهاء وبدء محادثة",
+      "color": "#7c3aed",
+      "sections": [
+        {
+          "number": "08",
+          "de": "Antworten auf: Wie haben Sie es herausgefunden?",
+          "ar": "لو بتتكلم مع حد وسألك إنت عرفت منين؟ هترد وتقول",
+          "phrases": [
+            { "id": "p18_08_01", "de": "Ich habe davon gehört.", "ar": "سمعت عن الموضوع ده", "tag": null },
+            { "id": "p18_08_02", "de": "Durch die Gerüchteküche.", "ar": "من كلام الناس / الإشاعات", "tag": "غير رسمي" },
+            { "id": "p18_08_03", "de": "Ich habe meine Quellen.", "ar": "ليا مصادري الخاصة", "tag": null },
+            { "id": "p18_08_04", "de": "Direkt aus erster Hand.", "ar": "عرفتها من المصدر مباشرة", "tag": null },
+            { "id": "p18_08_05", "de": "Direkt aus einer sicheren Quelle!", "ar": "مباشرة من مصدر موثوق!", "tag": null },
+            { "id": "p18_08_06", "de": "Das ist allgemein bekannt.", "ar": "دي حاجة معروفة وعادية", "tag": null }
+          ]
+        },
+        {
+          "number": "09",
+          "de": "Schlechte Nachrichten & Geheimhaltung",
+          "ar": "لما تكون حاجة شائعة أو مش عايز تقول مصدرك",
+          "phrases": [
+            { "id": "p18_09_01", "de": "Schlechte Nachrichten verbreiten sich schnell.", "ar": "الأخبار الوحشة بتنتشر بسرعة", "tag": null },
+            { "id": "p18_09_02", "de": "Das geht dich nichts an.", "ar": "ملكش دعوة", "tag": "غير رسمي" },
+            { "id": "p18_09_03", "de": "Wir haben unsere eigenen Wege, diese Dinge herauszufinden.", "ar": "لينا طرقنا نعرف بيها الحاجات دي", "tag": null },
+            { "id": "p18_09_04", "de": "Dazu sage ich lieber nichts.", "ar": "مقدرش أقولك عشان حلفت / أفضل ما أقولش", "tag": "غير رسمي" }
+          ]
+        },
+        {
+          "number": "10",
+          "de": "So beenden Sie ein Gespräch",
+          "ar": "إزاي تنهي محادثة بلباقة",
+          "phrases": [
+            { "id": "p18_10_01", "de": "Oh, es ist schon spät!", "ar": "أوه، بص على الوقت!", "tag": null },
+            { "id": "p18_10_02", "de": "Es wird spät.", "ar": "الوقت بيتأخر", "tag": null },
+            { "id": "p18_10_03", "de": "Nun, Ahmed, es ist wirklich schön, dich zu sehen, aber ich muss wirklich gehen.", "ar": "طيب يا أحمد، مبسوط إني شوفتك، لكن لازم أمشي", "tag": "غير رسمي" },
+            { "id": "p18_10_04", "de": "Es hat Spaß gemacht, mit dir zu sprechen.", "ar": "الكلام معاك كان ممتع", "tag": "غير رسمي" },
+            { "id": "p18_10_05", "de": "Es war schön, mit dir zu plaudern.", "ar": "كانت محادثة لطيفة معاك", "tag": "غير رسمي" },
+            { "id": "p18_10_06", "de": "Schön, dich wiederzusehen.", "ar": "مبسوط إني شوفتك تاني", "tag": "غير رسمي" },
+            { "id": "p18_10_07", "de": "Wir müssen Pläne machen, uns irgendwann wieder zu treffen.", "ar": "لازم نتفق نتقابل وقت تاني", "tag": null },
+            { "id": "p18_10_08", "de": "Lass uns mal zusammen zu Mittag essen.", "ar": "خلينا نتغدى سوا قريب", "tag": "غير رسمي" }
+          ],
+          "tip": "خلي بالك: بعد ما تقرأ الكلام ده، اسمعه مرة واتنين وعشرة وكرر ورا الصوتيات عشان تتعلم النطق الصح للكلمات والجمل!"
+        },
+        {
+          "number": "11",
+          "de": "Gespräch abrupt beenden",
+          "ar": "إنهاء محادثة بشكل مفاجئ",
+          "phrases": [
+            { "id": "p18_11_01", "de": "Ich muss mich beeilen.", "ar": "مضطر أمشي بسرعة", "tag": null },
+            { "id": "p18_11_02", "de": "Mir läuft die Zeit davon.", "ar": "معنديش وقت", "tag": null },
+            { "id": "p18_11_03", "de": "Ich muss mich jetzt verabschieden.", "ar": "لازم أمشي دلوقتي", "tag": null },
+            { "id": "p18_11_04", "de": "Schau mal, wie spät es ist!", "ar": "بص على الساعة!", "tag": "غير رسمي" },
+            { "id": "p18_11_05", "de": "Ich muss wirklich gehen.", "ar": "أنا فعلاً لازم أغادر", "tag": null },
+            { "id": "p18_11_06", "de": "Es war toll, mit dir zu reden, aber ich muss gehen.", "ar": "كان من الرائع إني أتكلم معاك، بس أنا لازم أمشي", "tag": "غير رسمي" },
+            { "id": "p18_11_07", "de": "Ich muss jetzt gehen.", "ar": "آسف، بس لازم أمشي دلوقتي", "tag": null },
+            { "id": "p18_11_08", "de": "Setzen wir das ein andermal fort.", "ar": "خلينا نكمل ده مرة تانية", "tag": null },
+            { "id": "p18_11_09", "de": "Oh Mann, ich bin spät dran!", "ar": "يا نهار أبيض، أنا متأخر أوي!", "tag": "عامي" },
+            { "id": "p18_11_10", "de": "Ich rufe dich später nochmal an.", "ar": "هبقى أكلمك تاني", "tag": null }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "chapterId": 5,
+      "chapterDe": "Schlafenszeit und Schlafengehen",
+      "chapterAr": "وقت النوم",
+      "chapterIntro": "الجمل اللي بتحتاجها لما تاخد قيلولة، أو رايح تنام، أو تقول تصبح على خير.",
+      "color": "#b91c1c",
+      "sections": [
+        {
+          "number": "01",
+          "de": "Ein Nickerchen machen",
+          "ar": "لما تاخد قيلولة",
+          "phrases": [
+            { "id": "p19_01_01", "de": "Ich wollte mich nur mal kurz aufs Ohr legen.", "ar": "أنا هاخد قيلولة سريعة", "tag": "تعبير مجازي" },
+            { "id": "p19_01_02", "de": "Ich werde ein Nickerchen machen.", "ar": "هاخد قيلولة", "tag": null },
+            { "id": "p19_01_03", "de": "Ich werde ein bisschen die Augen zumachen.", "ar": "هغمض عيني شوية / هنام شوية", "tag": "غير رسمي" },
+            { "id": "p19_01_04", "de": "Ich gehe schlafen.", "ar": "هنام شوية / رايح أنام", "tag": null },
+            { "id": "p19_01_05", "de": "Ich werde ein bisschen schlafen.", "ar": "هاخد قيلولة قصيرة", "tag": null }
+          ]
+        },
+        {
+          "number": "02",
+          "de": "Ich gehe schlafen",
+          "ar": "لما تروح للسرير عشان تنام",
+          "phrases": [
+            { "id": "p19_02_01", "de": "Ich denke, ich sage jetzt gute Nacht.", "ar": "يلا بقى تصبحوا على خير", "tag": null },
+            { "id": "p19_02_02", "de": "Meine Schlafenszeit ist vorbei.", "ar": "معاد نومي فات", "tag": null },
+            { "id": "p19_02_03", "de": "Ich gehe jetzt ins Bett.", "ar": "أنا رايح السرير دلوقتي", "tag": null },
+            { "id": "p19_02_04", "de": "Es ist Zeit fürs Bett.", "ar": "جه وقت النوم", "tag": null },
+            { "id": "p19_02_05", "de": "Also werde ich ins Bett gehen.", "ar": "خلاص أنا داخل أنام", "tag": null },
+            { "id": "p19_02_06", "de": "Ich werde gleich schlafen gehen.", "ar": "هنام حالاً", "tag": null }
+          ],
+          "tip": "خلي بالك: كل الجمل دي معناها إنك رايح تنام دلوقتي."
+        },
+        {
+          "number": "03",
+          "de": "Gute Nacht sagen",
+          "ar": "لما تقول تصبح على خير",
+          "phrases": [
+            { "id": "p19_03_01", "de": "Gute Nacht!", "ar": "تصبح على خير", "tag": null },
+            { "id": "p19_03_02", "de": "Schlafen Sie gut!", "ar": "نوم هني / تصبح على خير (رسمي)", "tag": "رسمي" },
+            { "id": "p19_03_03", "de": "Schlaf gut!", "ar": "نام كويس!", "tag": "غير رسمي" },
+            { "id": "p19_03_04", "de": "Süße Träume!", "ar": "أحلام سعيدة", "tag": "غير رسمي" },
+            { "id": "p19_03_05", "de": "Angenehme Träume!", "ar": "أحلام سعيدة ومريحة", "tag": null },
+            { "id": "p19_03_06", "de": "Bis morgen früh!", "ar": "أشوفك الصبح", "tag": null },
+            { "id": "p19_03_07", "de": "Bitte nicht stören.", "ar": "بلاش تزعجني", "tag": null },
+            { "id": "p19_03_08", "de": "Schlafen wie ein Stein.", "ar": "نام نوم عميق جداً", "tag": "تعبير مجازي" },
+            { "id": "p19_03_09", "de": "Ich werde dich in einer Minute zudecken.", "ar": "هاجي وأغطيك في دقيقة (تُقال للأطفال)", "tag": null },
+            { "id": "p19_03_10", "de": "Er schnarcht.", "ar": "هو بيشخّر", "tag": null },
+            { "id": "p19_03_11", "de": "Er wälzte sich die ganze Nacht hin und her.", "ar": "كان بيتقلب طول الليل", "tag": null },
+            { "id": "p19_03_12", "de": "Ich habe verschlafen.", "ar": "راحت عليا نومة / استغرقت في النوم", "tag": null },
+            { "id": "p19_03_13", "de": "Ich bin wieder ins Bett gekrochen.", "ar": "أنا نمت تاني بعد ما صحيت", "tag": null },
+            { "id": "p19_03_14", "de": "Er hat einen tiefen Schlaf.", "ar": "نومه تقيل", "tag": null },
+            { "id": "p19_03_15", "de": "Ich schlafe gerne.", "ar": "أنا بحب النوم", "tag": null }
+          ],
+          "tip": "خلي بالك: بعض الجمل زي Süße Träume و Ich werde dich zudecken بتُستخدم عادةً للأطفال أو المقربين."
+        }
+      ]
+    }
+  ]
+}
