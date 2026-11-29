@@ -26,27 +26,15 @@ import { TocView } from './components/TocView';
 const VOICE_OPTIONS = [
   { id: 'el_male', label: 'V3 (رجل)', group: 'V3', activeClass: 'bg-amber-500 text-slate-950', idleClass: 'text-amber-300 hover:text-white' },
   { id: 'el_female', label: 'V3 (امرأة)', group: 'V3', activeClass: 'bg-amber-500 text-slate-950', idleClass: 'text-amber-300 hover:text-white' },
-  { id: 'g31_male', label: 'Gemini 3.1 (رجل)', group: 'Google', activeClass: 'bg-violet-600 text-white', idleClass: 'text-violet-300 hover:text-white' },
-  { id: 'g31_female', label: 'Gemini 3.1 (امرأة)', group: 'Google', activeClass: 'bg-violet-600 text-white', idleClass: 'text-violet-300 hover:text-white' },
-  { id: 'chirp3_male', label: 'C3 (رجل)', group: 'C3', activeClass: 'bg-emerald-600 text-white', idleClass: 'text-emerald-300 hover:text-white' },
-  { id: 'chirp3_female', label: 'C3 (امرأة)', group: 'C3', activeClass: 'bg-emerald-600 text-white', idleClass: 'text-emerald-300 hover:text-white' },
   { id: 'florian', label: 'Florian HD', group: 'Microsoft', activeClass: 'bg-blue-600 text-white', idleClass: 'text-blue-300 hover:text-white' },
   { id: 'seraphina', label: 'Seraphina HD', group: 'Microsoft', activeClass: 'bg-pink-600 text-white', idleClass: 'text-pink-300 hover:text-white' },
-  { id: 'male', label: 'Christoph', group: 'Microsoft', activeClass: 'bg-slate-600 text-white', idleClass: 'text-slate-400 hover:text-white' },
-  { id: 'female', label: 'Tanja', group: 'Microsoft', activeClass: 'bg-slate-600 text-white', idleClass: 'text-slate-400 hover:text-white' },
 ];
 
 const VOICE_COVERAGE_NOTE = {
   el_male: 'ص 10 كاملة (23 جملة بأحاسيس واقعية) · باقي الصفحات Florian HD',
   el_female: 'ص 10 كاملة (23 جملة بأحاسيس واقعية) · باقي الصفحات Seraphina HD',
-  g31_male: 'ص 10: قسم 01 بالكامل + Guten Morgen + Was für eine Überraschung',
-  g31_female: 'عينات ص 10: Wie geht es dir? / Wie geht es Ihnen?',
-  chirp3_male: 'عينات ص 10: Hallo / Tagchen / Wie geht es dir? / Ihnen? / wie ist das Leben?',
-  chirp3_female: 'عينات ص 10: Hallo / Tagchen',
   florian: 'مفعّل لكل الـ 10 صفحات (235 جملة كاملة)',
   seraphina: 'مفعّل لكل الـ 10 صفحات (235 جملة كاملة)',
-  male: 'مفعّل لكل الـ 10 صفحات (235 جملة كاملة)',
-  female: 'مفعّل لكل الـ 10 صفحات (235 جملة كاملة)',
 };
 
 const ALL_PHRASES = bookData.pages.flatMap((p) =>
