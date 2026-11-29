@@ -60,8 +60,9 @@ export function useGermanAudio() {
           audioRef.current.pause();
         }
 
+        const base = import.meta.env.BASE_URL || './';
         const ext = activeVoice.startsWith('chirp3_') || activeVoice.startsWith('g31_') ? 'wav' : 'mp3';
-        const audio = new Audio(`/audio/${activeVoice}/${phrase.id}.${ext}`);
+        const audio = new Audio(`${base}audio/${activeVoice}/${phrase.id}.${ext}`);
         audio.playbackRate = activeSpeed;
         audioRef.current = audio;
         setPlayingId(phrase.id);
@@ -75,7 +76,7 @@ export function useGermanAudio() {
         audio.onerror = () => {
           if (activeVoice.startsWith('chirp3_') || activeVoice.startsWith('g31_') || activeVoice.startsWith('el_')) {
             const fallbackVoice = activeVoice.endsWith('_female') ? 'seraphina' : 'florian';
-            const fbAudio = new Audio(`/audio/${fallbackVoice}/${phrase.id}.mp3`);
+            const fbAudio = new Audio(`${base}audio/${fallbackVoice}/${phrase.id}.mp3`);
             fbAudio.playbackRate = activeSpeed;
             audioRef.current = fbAudio;
             fbAudio.onended = () => {
