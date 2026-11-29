@@ -1,25 +1,35 @@
 import { useState, useRef, useCallback, useEffect } from 'react';
 
 export function useGermanAudio() {
-  const [voice, setVoice] = useState('el_male'); // 'el_male' | 'el_female' | 'florian' | 'seraphina' | 'g31_male' | 'g31_female'
-  const [speed, setSpeed] = useState(1.0); // 1.0 | 0.75
+  const [voice, setVoice] = useState(() => localStorage.getItem('sg_voice') || 'el_male');
+  const [speed, setSpeed] = useState(() => Number(localStorage.getItem('sg_speed') || '1'));
   const [playingId, setPlayingId] = useState(null);
+  const [activePhrase, setActivePhrase] = useState(null);
   const [shadowingState, setShadowingState] = useState({
     active: false,
     phase: 'idle', // 'playing' | 'repeat' | 'idle'
     currentIndex: 0,
     total: 0,
+    pauseMs: 2000,
   });
 
   // Voice recorder state for "سجّل وقارن نطقك"
   const [recordingId, setRecordingId] = useState(null);
-  const [recordedAudios, setRecordedAudios] = useState({}); // { [phraseId]: objectUrl }
+  const [recordedAudios, setRecordedAudios] = useState({});
   const [playingRecordingId, setPlayingRecordingId] = useState(null);
 
   const audioRef = useRef(null);
   const shadowCancelRef = useRef(false);
   const mediaRecorderRef = useRef(null);
   const chunksRef = useRef([]);
+
+  useEffect(() => {
+    localStorage.setItem('sg_voice', voice);
+  }, [voice]);
+
+  useEffect(() => {
+    localStorage.setItem('sg_speed', String(speed));
+  }, [speed]);
 
   const stopAudio = useCallback(() => {
     shadowCancelRef.current = true;
@@ -31,8 +41,9 @@ export function useGermanAudio() {
       window.speechSynthesis.cancel();
     }
     setPlayingId(null);
+    setActivePhrase(null);
     setPlayingRecordingId(null);
-    setShadowingState({ active: false, phase: 'idle', currentIndex: 0, total: 0 });
+    setShadowingState({ active: false, phase: 'idle', currentIndex: 0, total: 0, pauseMs: 2000 });
   }, []);
 
   const playPhrase = useCallback(
@@ -54,6 +65,7 @@ export function useGermanAudio() {
         audio.playbackRate = activeSpeed;
         audioRef.current = audio;
         setPlayingId(phrase.id);
+        setActivePhrase(phrase);
 
         audio.onended = () => {
           setPlayingId((prev) => (prev === phrase.id ? null : prev));
@@ -61,7 +73,6 @@ export function useGermanAudio() {
         };
 
         audio.onerror = () => {
-          // If Chirp 3 HD sample isn't generated for this phrase yet, fall back to Florian/Seraphina HD (never robotic browser voice)
           if (activeVoice.startsWith('chirp3_') || activeVoice.startsWith('g31_') || activeVoice.startsWith('el_')) {
             const fallbackVoice = activeVoice.endsWith('_female') ? 'seraphina' : 'florian';
             const fbAudio = new Audio(`/audio/${fallbackVoice}/${phrase.id}.mp3`);
@@ -103,31 +114,34 @@ export function useGermanAudio() {
       for (let i = 0; i < phrases.length; i++) {
         if (shadowCancelRef.current) break;
         const phrase = phrases[i];
+        const pauseMs = Math.min(3400, Math.max(1800, phrase.de.length * 58));
 
+        setActivePhrase(phrase);
         setShadowingState({
           active: true,
           phase: 'playing',
           currentIndex: i,
           total: phrases.length,
+          pauseMs,
         });
 
         await playPhrase(phrase);
         if (shadowCancelRef.current) break;
 
-        // Pause for user to repeat out loud (Shadowing)
         setShadowingState({
           active: true,
           phase: 'repeat',
           currentIndex: i,
           total: phrases.length,
+          pauseMs,
         });
 
-        const pauseMs = Math.min(3200, Math.max(1600, phrase.de.length * 55));
         await new Promise((r) => setTimeout(r, pauseMs));
       }
 
       if (!shadowCancelRef.current) {
-        setShadowingState({ active: false, phase: 'idle', currentIndex: 0, total: 0 });
+        setActivePhrase(null);
+        setShadowingState({ active: false, phase: 'idle', currentIndex: 0, total: 0, pauseMs: 2000 });
       }
     },
     [playPhrase, stopAudio]
@@ -196,6 +210,7 @@ export function useGermanAudio() {
     speed,
     setSpeed,
     playingId,
+    activePhrase,
     playPhrase,
     stopAudio,
     shadowingState,

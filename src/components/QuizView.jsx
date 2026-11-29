@@ -1,5 +1,16 @@
 import { useState, useMemo, useEffect } from 'react';
-import { Volume2, CheckCircle2, XCircle, Trophy, RotateCcw, Headphones, MessageSquare } from 'lucide-react';
+import { motion, AnimatePresence } from 'framer-motion';
+import confetti from 'canvas-confetti';
+import {
+  Volume2,
+  CheckCircle2,
+  XCircle,
+  Trophy,
+  RotateCcw,
+  Headphones,
+  MessageSquare,
+  Star,
+} from 'lucide-react';
 
 function shuffle(arr) {
   const copy = [...arr];
@@ -10,12 +21,20 @@ function shuffle(arr) {
   return copy;
 }
 
-export function QuizView({ phrases, allPhrases, pageLabel, onPlayNormal }) {
-  const [mode, setMode] = useState('listen'); // 'listen' (hear DE -> pick AR) | 'situation' (read AR -> pick DE)
+export function QuizView({
+  phrases,
+  allPhrases,
+  pageLabel,
+  favorites = [],
+  onToggleFavorite,
+  onPlayNormal,
+}) {
+  const [mode, setMode] = useState('listen'); // 'listen' | 'situation'
   const [seed, setSeed] = useState(0);
   const [qIndex, setQIndex] = useState(0);
   const [selectedId, setSelectedId] = useState(null);
   const [score, setScore] = useState(0);
+  const [missedPhrases, setMissedPhrases] = useState([]);
   const [finished, setFinished] = useState(false);
 
   const questions = useMemo(() => {
@@ -36,6 +55,7 @@ export function QuizView({ phrases, allPhrases, pageLabel, onPlayNormal }) {
     setQIndex(0);
     setSelectedId(null);
     setScore(0);
+    setMissedPhrases([]);
     setFinished(false);
   }, [phrases, mode, seed]);
 
@@ -47,9 +67,22 @@ export function QuizView({ phrases, allPhrases, pageLabel, onPlayNormal }) {
     }
   }, [qIndex, mode, finished, currentQ, selectedId, onPlayNormal]);
 
+  useEffect(() => {
+    if (finished && questions.length > 0) {
+      const pct = Math.round((score / questions.length) * 100);
+      if (pct >= 70) {
+        confetti({
+          particleCount: 75,
+          spread: 65,
+          origin: { y: 0.6 },
+        });
+      }
+    }
+  }, [finished, score, questions.length]);
+
   if (!questions.length) {
     return (
-      <div className="rounded-3xl border border-slate-800 bg-slate-900/60 p-8 text-center text-slate-400">
+      <div className="surface-card text-ink-muted rounded-3xl p-8 text-center">
         لا توجد جمل كافية لعمل اختبار.
       </div>
     );
@@ -60,6 +93,8 @@ export function QuizView({ phrases, allPhrases, pageLabel, onPlayNormal }) {
     setSelectedId(opt.id);
     if (opt.id === currentQ.target.id) {
       setScore((s) => s + 1);
+    } else {
+      setMissedPhrases((prev) => [...prev, currentQ.target]);
     }
     onPlayNormal(currentQ.target);
   };
@@ -73,48 +108,90 @@ export function QuizView({ phrases, allPhrases, pageLabel, onPlayNormal }) {
     }
   };
 
-  const restart = () => {
-    setSeed((s) => s + 1);
-  };
-
   if (finished) {
     const percent = Math.round((score / questions.length) * 100);
     return (
-      <div className="mx-auto max-w-lg rounded-3xl border border-slate-800 bg-slate-900/80 p-8 text-center">
-        <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-500/15 text-amber-400">
+      <motion.div
+        initial={{ opacity: 0, scale: 0.96 }}
+        animate={{ opacity: 1, scale: 1 }}
+        className="surface-card mx-auto max-w-xl rounded-3xl p-6 text-center sm:p-8"
+      >
+        <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-500/15 text-amber-500">
           <Trophy className="h-9 w-9" />
         </div>
-        <h3 className="text-2xl font-black text-white">عاش يا بطل!</h3>
-        <p className="mt-2 text-slate-300">
-          جبت <span className="font-extrabold text-emerald-400">{score}</span> من{' '}
-          <span className="font-bold text-white">{questions.length}</span> ({percent}%) في اختبار {pageLabel}
+        <h3 className="text-ink text-2xl font-black">
+          {percent >= 80 ? 'ممتاز جداً! 🎉' : percent >= 50 ? 'عاش يا بطل!' : 'بداية كويسة!'}
+        </h3>
+        <p className="text-ink-secondary mt-2 text-base">
+          جبت <span className="font-extrabold text-emerald-500">{score}</span> من{' '}
+          <span className="text-ink font-bold">{questions.length}</span> ({percent}%) في اختبار{' '}
+          {pageLabel}
         </p>
-        <p className="mt-1 text-xs text-slate-400">
-          {percent >= 80
-            ? 'أداء ممتاز! الأكسنت والجمل ثبتت معاك تمام.'
-            : 'كويس جداً! اسمع الصوتيات تاني وجرب اختبار جديد لتثبيت الجمل.'}
-        </p>
+
+        {/* Review Missed Phrases directly */}
+        {missedPhrases.length > 0 && (
+          <div className="mt-6 space-y-2 text-right">
+            <p className="text-ink-muted text-xs font-bold">
+              جمل تستاهل مراجعة سريعة ({missedPhrases.length}):
+            </p>
+            {missedPhrases.map((ph) => {
+              const isFav = favorites.includes(ph.id);
+              return (
+                <div
+                  key={ph.id}
+                  className="surface-elevated flex items-center justify-between gap-3 rounded-2xl p-3"
+                >
+                  <div className="min-w-0">
+                    <p className="font-de text-ink truncate text-left text-sm font-bold">{ph.de}</p>
+                    <p className="text-ink-muted truncate text-xs">{ph.ar}</p>
+                  </div>
+                  <div className="flex shrink-0 items-center gap-1.5">
+                    <button
+                      onClick={() => onPlayNormal(ph)}
+                      className="flex h-8 w-8 items-center justify-center rounded-xl bg-amber-500/15 text-amber-500 hover:bg-amber-500 hover:text-slate-950"
+                      title="استمع"
+                    >
+                      <Volume2 className="h-4 w-4" />
+                    </button>
+                    {onToggleFavorite && (
+                      <button
+                        onClick={() => onToggleFavorite(ph.id)}
+                        className={`flex h-8 w-8 items-center justify-center rounded-xl ${
+                          isFav ? 'bg-amber-500/20 text-amber-500' : 'text-ink-muted hover:text-amber-500'
+                        }`}
+                        title="أضف لكشكولي"
+                      >
+                        <Star className={`h-4 w-4 ${isFav ? 'fill-amber-500' : ''}`} />
+                      </button>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+
         <button
-          onClick={restart}
-          className="mt-6 inline-flex items-center gap-2 rounded-2xl bg-blue-600 px-6 py-3 text-sm font-bold text-white hover:bg-blue-500"
+          onClick={() => setSeed((s) => s + 1)}
+          className="mt-6 inline-flex items-center gap-2 rounded-2xl bg-amber-500 px-6 py-3 text-sm font-bold text-slate-950 shadow-lg shadow-amber-500/20 transition hover:bg-amber-400 active:scale-95"
         >
           <RotateCcw className="h-4 w-4" />
           اختبار جديد
         </button>
-      </div>
+      </motion.div>
     );
   }
 
   return (
     <div className="mx-auto max-w-xl">
       {/* Mode Switcher */}
-      <div className="mb-5 grid grid-cols-2 gap-2 rounded-2xl border border-slate-800 bg-slate-900 p-1.5">
+      <div className="surface-card mb-5 grid grid-cols-2 gap-1.5 rounded-2xl p-1.5">
         <button
           onClick={() => setMode('listen')}
           className={`inline-flex items-center justify-center gap-2 rounded-xl py-2.5 text-xs font-bold transition ${
             mode === 'listen'
-              ? 'bg-blue-600 text-white shadow'
-              : 'text-slate-400 hover:text-white'
+              ? 'bg-amber-500 text-slate-950 shadow'
+              : 'text-ink-muted hover:text-ink'
           }`}
         >
           <Headphones className="h-4 w-4" />
@@ -124,8 +201,8 @@ export function QuizView({ phrases, allPhrases, pageLabel, onPlayNormal }) {
           onClick={() => setMode('situation')}
           className={`inline-flex items-center justify-center gap-2 rounded-xl py-2.5 text-xs font-bold transition ${
             mode === 'situation'
-              ? 'bg-blue-600 text-white shadow'
-              : 'text-slate-400 hover:text-white'
+              ? 'bg-amber-500 text-slate-950 shadow'
+              : 'text-ink-muted hover:text-ink'
           }`}
         >
           <MessageSquare className="h-4 w-4" />
@@ -133,76 +210,111 @@ export function QuizView({ phrases, allPhrases, pageLabel, onPlayNormal }) {
         </button>
       </div>
 
-      {/* Question Header */}
-      <div className="mb-3 flex items-center justify-between text-xs text-slate-400">
-        <span>سؤال {qIndex + 1} من {questions.length}</span>
-        <span className="font-bold text-emerald-400">النتيجة: {score}</span>
+      {/* Progress Bar & Counter */}
+      <div className="mb-2 flex items-center justify-between text-xs">
+        <span className="text-ink-muted font-semibold">
+          سؤال {qIndex + 1} من {questions.length}
+        </span>
+        <span className="font-extrabold text-emerald-500">النتيجة: {score}</span>
+      </div>
+      <div className="mb-5 h-1.5 w-full overflow-hidden rounded-full bg-slate-500/20">
+        <div
+          className="h-full rounded-full bg-amber-500 transition-all duration-300"
+          style={{ width: `${((qIndex + 1) / questions.length) * 100}%` }}
+        />
       </div>
 
-      {/* Question Prompt */}
-      <div className="mb-5 rounded-3xl border border-slate-800 bg-slate-900/90 p-6 text-center">
-        {mode === 'listen' ? (
-          <div className="space-y-3">
-            <p className="text-xs font-semibold text-blue-400">اسمع الجملة بالأكسنت الألماني واختار معناها</p>
-            <button
-              onClick={() => onPlayNormal(currentQ.target)}
-              className="mx-auto inline-flex items-center gap-2.5 rounded-2xl bg-blue-600 px-6 py-3.5 text-base font-bold text-white shadow-lg shadow-blue-600/20 hover:bg-blue-500 active:scale-95"
-            >
-              <Volume2 className="h-5 w-5" />
-              شغّل الصوت تاني
-            </button>
-            {selectedId && (
-              <p className="font-de pt-2 text-lg font-bold text-slate-200">{currentQ.target.de}</p>
+      {/* Animated Question Card */}
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={`${mode}-${qIndex}-${seed}`}
+          initial={{ opacity: 0, x: -16 }}
+          animate={{ opacity: 1, x: 0 }}
+          exit={{ opacity: 0, x: 16 }}
+          transition={{ duration: 0.2 }}
+        >
+          <div className="surface-card mb-5 rounded-3xl p-6 text-center">
+            {mode === 'listen' ? (
+              <div className="space-y-3">
+                <p className="text-xs font-bold text-amber-500">
+                  اسمع الجملة بالأكسنت الألماني واختار معناها
+                </p>
+                <button
+                  onClick={() => onPlayNormal(currentQ.target)}
+                  className="mx-auto inline-flex items-center gap-2.5 rounded-2xl bg-amber-500 px-6 py-3.5 text-sm font-extrabold text-slate-950 shadow-lg shadow-amber-500/20 transition hover:bg-amber-400 active:scale-95"
+                >
+                  <Volume2 className="h-5 w-5" />
+                  شغّل الصوت تاني
+                </button>
+                {selectedId && (
+                  <p className="font-de text-ink pt-2 text-lg font-bold">{currentQ.target.de}</p>
+                )}
+              </div>
+            ) : (
+              <div className="space-y-2">
+                <p className="text-xs font-bold text-amber-500">هتقول إيه بالألماني في الموقف ده؟</p>
+                <p className="text-ink text-2xl font-black">«{currentQ.target.ar}»</p>
+              </div>
             )}
           </div>
-        ) : (
-          <div className="space-y-2">
-            <p className="text-xs font-semibold text-amber-400">هتقول إيه بالألماني في الموقف ده؟</p>
-            <p className="text-2xl font-black text-white">«{currentQ.target.ar}»</p>
+
+          {/* Options */}
+          <div className="space-y-2.5">
+            {currentQ.options.map((opt) => {
+              const isCorrect = opt.id === currentQ.target.id;
+              const isPicked = selectedId === opt.id;
+              const isWrongPick = selectedId && isPicked && !isCorrect;
+
+              let style = 'surface-card text-ink hover:border-amber-500/45';
+              if (selectedId) {
+                if (isCorrect) {
+                  style =
+                    'border border-emerald-500 bg-emerald-500/15 text-emerald-700 dark:text-emerald-200';
+                } else if (isPicked) {
+                  style = 'border border-rose-500 bg-rose-500/15 text-rose-700 dark:text-rose-200';
+                } else {
+                  style = 'surface-elevated text-ink-muted opacity-55';
+                }
+              }
+
+              return (
+                <motion.button
+                  key={opt.id}
+                  animate={isWrongPick ? { x: [0, -7, 7, -4, 4, 0] } : undefined}
+                  transition={{ duration: 0.32 }}
+                  onClick={() => handleAnswer(opt)}
+                  disabled={!!selectedId}
+                  className={`flex w-full items-center justify-between gap-3 rounded-2xl p-4 text-right transition active:scale-[0.99] ${style}`}
+                >
+                  <span
+                    className={
+                      mode === 'situation'
+                        ? 'font-de text-left text-base font-bold'
+                        : 'text-base font-bold'
+                    }
+                  >
+                    {mode === 'listen' ? opt.ar : opt.de}
+                  </span>
+                  {selectedId && isCorrect && (
+                    <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-500" />
+                  )}
+                  {isWrongPick && <XCircle className="h-5 w-5 shrink-0 text-rose-500" />}
+                </motion.button>
+              );
+            })}
           </div>
-        )}
-      </div>
-
-      {/* Options */}
-      <div className="space-y-2.5">
-        {currentQ.options.map((opt) => {
-          const isCorrect = opt.id === currentQ.target.id;
-          const isPicked = selectedId === opt.id;
-          let style = 'border-slate-800 bg-slate-900/75 text-slate-200 hover:border-slate-700 hover:bg-slate-900';
-          if (selectedId) {
-            if (isCorrect) {
-              style = 'border-emerald-500 bg-emerald-500/15 text-emerald-200';
-            } else if (isPicked) {
-              style = 'border-rose-500 bg-rose-500/15 text-rose-200';
-            } else {
-              style = 'border-slate-800/60 bg-slate-900/40 text-slate-500';
-            }
-          }
-
-          return (
-            <button
-              key={opt.id}
-              onClick={() => handleAnswer(opt)}
-              disabled={!!selectedId}
-              className={`flex w-full items-center justify-between gap-3 rounded-2xl border p-4 text-right transition ${style}`}
-            >
-              <span className={mode === 'situation' ? 'font-de text-left text-base font-bold' : 'text-base font-bold'}>
-                {mode === 'listen' ? opt.ar : opt.de}
-              </span>
-              {selectedId && isCorrect && <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-400" />}
-              {selectedId && isPicked && !isCorrect && <XCircle className="h-5 w-5 shrink-0 text-rose-400" />}
-            </button>
-          );
-        })}
-      </div>
+        </motion.div>
+      </AnimatePresence>
 
       {selectedId && (
-        <button
+        <motion.button
+          initial={{ opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
           onClick={handleNext}
-          className="mt-5 w-full rounded-2xl bg-blue-600 py-3.5 text-sm font-extrabold text-white transition hover:bg-blue-500 active:scale-[0.99]"
+          className="mt-5 w-full rounded-2xl bg-amber-500 py-3.5 text-sm font-extrabold text-slate-950 shadow-lg shadow-amber-500/20 transition hover:bg-amber-400 active:scale-[0.99]"
         >
           {qIndex + 1 >= questions.length ? 'عرض النتيجة النهائية' : 'السؤال التالي ←'}
-        </button>
+        </motion.button>
       )}
     </div>
   );

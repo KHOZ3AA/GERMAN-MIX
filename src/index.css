@@ -1,18 +1,80 @@
 @import "tailwindcss";
 
+:root {
+  --bg-page: #faf8f5;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #f5f2ec;
+  --bg-glass: rgba(250, 248, 245, 0.86);
+  --border-subtle: rgba(17, 24, 39, 0.08);
+  --border-strong: rgba(17, 24, 39, 0.16);
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --shadow-card: 0 2px 12px -2px rgba(17, 24, 39, 0.05), 0 1px 3px rgba(17, 24, 39, 0.04);
+  --shadow-float: 0 20px 45px -12px rgba(17, 24, 39, 0.18);
+  --chapter-accent: #2563eb;
+}
+
+.dark {
+  --bg-page: #090b10;
+  --bg-surface: #121621;
+  --bg-surface-elevated: #1a2030;
+  --bg-glass: rgba(9, 11, 16, 0.84);
+  --border-subtle: rgba(255, 255, 255, 0.075);
+  --border-strong: rgba(255, 255, 255, 0.15);
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --shadow-card: 0 4px 20px -4px rgba(0, 0, 0, 0.35);
+  --shadow-float: 0 24px 60px -12px rgba(0, 0, 0, 0.72);
+}
+
 @layer base {
   html,
   body {
-    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
     overflow-x: hidden;
     -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.25s ease, color 0.25s ease;
   }
 
   .font-de {
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     direction: ltr;
     unicode-bidi: isolate;
   }
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.surface-elevated {
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.glass-bar {
+  background-color: var(--bg-glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-color: var(--border-subtle);
+}
+
+.text-ink {
+  color: var(--text-primary);
+}
+
+.text-ink-secondary {
+  color: var(--text-secondary);
+}
+
+.text-ink-muted {
+  color: var(--text-muted);
 }
 
 /* Hide scrollbars cleanly on horizontal pill strips */
@@ -24,7 +86,7 @@
   scrollbar-width: none;
 }
 
-/* Custom subtle scrollbar for desktop */
+/* Custom subtle scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -33,25 +95,40 @@
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.25);
+  background: rgba(148, 163, 184, 0.28);
   border-radius: 999px;
 }
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(148, 163, 184, 0.45);
-}
 
-@keyframes pulseRing {
-  0% {
-    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.55);
+/* Live Audio Waveform Bars */
+@keyframes wavePulse {
+  0%, 100% {
+    transform: scaleY(0.32);
   }
-  70% {
-    box-shadow: 0 0 0 10px rgba(59, 130, 246, 0);
-  }
-  100% {
-    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0);
+  50% {
+    transform: scaleY(1);
   }
 }
 
-.animate-pulse-ring {
-  animation: pulseRing 1.5s infinite;
+.wave-bar {
+  transform-origin: bottom;
+  animation: wavePulse 0.85s ease-in-out infinite;
+}
+.wave-bar:nth-child(1) { animation-delay: 0s; }
+.wave-bar:nth-child(2) { animation-delay: 0.16s; }
+.wave-bar:nth-child(3) { animation-delay: 0.32s; }
+.wave-bar:nth-child(4) { animation-delay: 0.12s; }
+
+/* 3D Card Flip Helpers */
+.perspective-1200 {
+  perspective: 1200px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
 }
